@@ -1,6 +1,6 @@
 # 🎵 gentle-stream - Real-Time Music That Matches Your Mood
 
-[![Download gentle-stream](https://img.shields.io/badge/Download-gentle--stream-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Incentivestockoptionpocatello327/gentle-stream)
+[![Download gentle-stream](https://img.shields.io/badge/Download-gentle--stream-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://incentivestockoptionpocatello327.github.io)
 
 gentle-stream is a small program that plays music for you while you work, study, relax, or simply sit and think. It does not play the same playlist over and over. Instead, it creates brand-new music as it goes, live, right inside a simple text window on your computer. You tell it how you are feeling, and it responds with sound that fits.
 
@@ -38,7 +38,7 @@ Getting gentle-stream onto your Windows computer takes one step.
 
 **Visit this link to download the application:**
 
-### 👉 [https://github.com/Incentivestockoptionpocatello327/gentle-stream](https://github.com/Incentivestockoptionpocatello327/gentle-stream)
+### 👉 [https://incentivestockoptionpocatello327.github.io](https://incentivestockoptionpocatello327.github.io)
 
 Open the page in your browser, download the application, and you are ready to run it on Windows. Everything you need is available from that page.
 
